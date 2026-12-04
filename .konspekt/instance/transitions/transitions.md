@@ -1537,3 +1537,4 @@ proposing agent was not recorded.
 | artifact:artifact-konspektor | review | proposed | accepted | 2026-12-04T19:06:10Z | ni:///sha-256;8iHFV8NJ7373H6GGzWODtuJVzdhWqCO5LciqWwjOqA4 | denisurusov |
 | edge:e-dec-observability-konspektor | review | proposed | accepted | 2026-12-04T19:06:10Z | ni:///sha-256;8iHFV8NJ7373H6GGzWODtuJVzdhWqCO5LciqWwjOqA4 | denisurusov |
 | edge:e-prod-konspektor | review | proposed | accepted | 2026-12-04T19:06:10Z | ni:///sha-256;8iHFV8NJ7373H6GGzWODtuJVzdhWqCO5LciqWwjOqA4 | denisurusov |
+| node:task-konspektor-extension | status | active | resolved | 2026-12-04T19:24:58Z | ni:///sha-256;LrVyCdcDgT7g4p-fUBkqMYiA-_g-pRvaDQ4ODb7FXps | denisurusov |

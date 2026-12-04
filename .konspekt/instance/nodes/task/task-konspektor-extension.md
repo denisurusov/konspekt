@@ -2,7 +2,7 @@
 id: task-konspektor-extension
 type: task
 title: Land the Konspektor VS Code mind-map extension (PR 124) and make it installable
-status: active
+status: resolved
 summary:
   origin: machine
   pinned: false
@@ -14,7 +14,7 @@ provenance:
   timestamp: 2026-12-04T19:06:10Z
   confidence: 0.7
 createdAt: 2026-12-04T19:06:10Z
-updatedAt: 2026-12-04T19:06:10Z
+updatedAt: 2026-12-04T19:24:58Z
 ```
 # Task: Land the Konspektor VS Code mind-map extension (PR 124) and make it installable
 
@@ -30,6 +30,9 @@ instance, and `setup/init.mjs` adds it to an adopter's `.gitignore`;
 `.github/workflows/konspektor-test.yml` runs its tests and
 `.github/workflows/konspektor-release.yml` attaches a `.vsix` to a
 `konspektor-v<version>` release.
+
+**Resolved.** #125 merged as `67833dc` (#124 closed as merged); release
+`konspektor-v0.1.0` carries `konspektor-0.1.0.vsix`, whose files match `main`.
 
 **Open.** `src/parse.js` and `src/yaml.js` re-implement the reader in
 `lib/conformance.mjs`; whether to share one reader is undecided.
