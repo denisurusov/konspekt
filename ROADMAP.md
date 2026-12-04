@@ -3,7 +3,7 @@
      Check freshness with: node tools/roadmap.mjs --check
      This file is a pure function of .konspekt/instance/ (no timestamps baked in).
      Goals and tasks are graph nodes; the horizon is derived from node status/review.
-     contentHash: sha256:f1c707f5504cc956 -->
+     contentHash: sha256:2d7c433d75c9435a -->
 
 # konspekt roadmap
 
@@ -137,6 +137,7 @@ Make the state and history of an instance legible enough to act on. Read as quer
 **Later** — _proposed, not yet committed_
 
 - Analytics and mining over the graph
+- Publish Konspektor to the Visual Studio Marketplace under Jan Rock's publisher
 - Continuous monitoring of an instance
 
 **Shipped** — _resolved_
@@ -252,4 +253,4 @@ Let several participants — people and agents — propose into and review one s
 
 ---
 
-Generated from 9 goal(s) and 119 task-listing(s) over the instance graph.
+Generated from 9 goal(s) and 120 task-listing(s) over the instance graph.
