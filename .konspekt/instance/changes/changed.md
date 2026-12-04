@@ -831,3 +831,5 @@ commit order; the channel was not live during that work.
 | goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/konspektor-0.1.0.vsix | 2026-12-04T18:19:45Z |
 | goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/src/generate.js | 2026-12-04T18:19:45Z |
 | goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/test/konspektor.test.js | 2026-12-04T18:19:45Z |
+| goal-observability | 05a7fe2adeed2f92131ff7983d1e320721f1e0a5 | docs/index.html | 2026-12-04T18:58:52Z |
+| goal-observability | 05a7fe2adeed2f92131ff7983d1e320721f1e0a5 | setup/README.md | 2026-12-04T18:58:52Z |
