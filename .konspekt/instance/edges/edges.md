@@ -624,3 +624,6 @@ proposal.
 | e-dec-observability-konspektor | decomposes | node:goal-observability | node:task-konspektor-extension |  | accepted |
 | e-prod-konspektor | produces | node:task-konspektor-extension | artifact:artifact-konspektor |  | accepted |
 | e-dec-adoption-actionsnode24 | decomposes | node:goal-adoption | node:task-actions-node24 |  | accepted |
+| e-not-konspektor-independentreader | notes | node:task-konspektor-extension | noteworthy:nw-konspektor-independent-reader |  | accepted |
+| e-men-konspektor-gap | mentions | node:task-konspektor-extension | concept:concept-second-implementer-gap |  | proposed |
+| e-mark-second-firstindependent | marks | waypoint:wp-first-independent-implementer | node:task-second-implementer |  | accepted |
