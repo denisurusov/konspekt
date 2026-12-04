@@ -251,3 +251,4 @@ yet. `landed` is the default-branch commit that carries the change; `match` is
 | https://github.com/finos-labs/konspekt/pull/125 | merged | 67833dc13ecc25bff8f7138d71106464b03abadf | 8aa6daa145e58b40a48f1b612d918a3eaa89af7c | 2026-12-04T19:10:23Z | 8aa6daa145e58b40a48f1b612d918a3eaa89af7c | same |
 |  | direct |  | 6958649dd9f4b020637f34f805e9a5be6a7ceaaf | 2026-12-04T19:25:05Z | 6958649dd9f4b020637f34f805e9a5be6a7ceaaf | same |
 |  | direct |  | 4596ce51e22ec9ed0b03aded738ff3dfbe774872 | 2026-12-04T19:27:23Z | 4596ce51e22ec9ed0b03aded738ff3dfbe774872 | same |
+|  | direct |  | 2638904c0381e05d6df0f59a5374a9413637559b | 2026-12-04T19:38:07Z | 2638904c0381e05d6df0f59a5374a9413637559b | same |
