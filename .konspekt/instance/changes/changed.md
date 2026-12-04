@@ -833,3 +833,13 @@ commit order; the channel was not live during that work.
 | goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/test/konspektor.test.js | 2026-12-04T18:19:45Z |
 | goal-observability | 05a7fe2adeed2f92131ff7983d1e320721f1e0a5 | docs/index.html | 2026-12-04T18:58:52Z |
 | goal-observability | 05a7fe2adeed2f92131ff7983d1e320721f1e0a5 | setup/README.md | 2026-12-04T18:58:52Z |
+| goal-observability | e5cadbe9655dc22fce70fead282bfabf3fa61133 | docs/index.html | 2026-12-04T19:06:28Z |
+| goal-observability | e5cadbe9655dc22fce70fead282bfabf3fa61133 | docs/visuals/ide/konspektor-mind-map.png | 2026-12-04T19:06:28Z |
+| goal-observability | 0442a408216ae9756d0ebc7129b2efd295defad0 | setup/README.md | 2026-12-04T19:06:28Z |
+| goal-observability | 0442a408216ae9756d0ebc7129b2efd295defad0 | setup/init.mjs | 2026-12-04T19:06:28Z |
+| goal-observability | 0442a408216ae9756d0ebc7129b2efd295defad0 | test/setup-init.test.mjs | 2026-12-04T19:06:28Z |
+| goal-observability | a78d6a83c41f006fee53dde01914a5bdadeb5c75 | .github/workflows/konspektor-release.yml | 2026-12-04T19:06:28Z |
+| goal-observability | a78d6a83c41f006fee53dde01914a5bdadeb5c75 | extensions/konspektor/.vscodeignore | 2026-12-04T19:06:28Z |
+| goal-observability | a78d6a83c41f006fee53dde01914a5bdadeb5c75 | extensions/konspektor/README.md | 2026-12-04T19:06:28Z |
+| goal-observability | a78d6a83c41f006fee53dde01914a5bdadeb5c75 | extensions/konspektor/package.json | 2026-12-04T19:06:28Z |
+| task-konspektor-extension | 8aa6daa145e58b40a48f1b612d918a3eaa89af7c | ROADMAP.md | 2026-12-04T19:06:28Z |
