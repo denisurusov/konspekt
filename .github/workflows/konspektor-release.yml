@@ -13,10 +13,15 @@ name: konspektor release
 #      secret, the step is skipped and the release still completes.
 #
 # Release:  git tag konspektor-v0.1.0 && git push origin konspektor-v0.1.0
+#
+# Dry run:  gh workflow run konspektor-release.yml --ref main
+#   A manual run (workflow_dispatch) does steps 1 and 2 only: it skips the tag
+#   check, creates no release and publishes nothing.
 
 on:
   push:
     tags: ["konspektor-v*"]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -47,7 +52,7 @@ jobs:
         run: |
           version="$(node -p "require('./package.json').version")"
           tag="${GITHUB_REF_NAME#konspektor-v}"
-          if [ "$tag" != "$version" ]; then
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ "$tag" != "$version" ]; then
             echo "::error::tag $GITHUB_REF_NAME does not match package.json version $version"
             exit 1
           fi
@@ -61,6 +66,7 @@ jobs:
         run: npx --yes "$VSCE" package --out "${{ steps.version.outputs.vsix }}"
 
       - name: GitHub release
+        if: ${{ github.event_name == 'push' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -70,5 +76,5 @@ jobs:
             --latest=false
 
       - name: Publish to the Visual Studio Marketplace
-        if: ${{ env.VSCE_PAT != '' }}
+        if: ${{ github.event_name == 'push' && env.VSCE_PAT != '' }}
         run: npx --yes "$VSCE" publish --packagePath "${{ steps.version.outputs.vsix }}"
