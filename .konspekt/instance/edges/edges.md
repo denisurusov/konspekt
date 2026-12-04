@@ -627,3 +627,4 @@ proposal.
 | e-not-konspektor-independentreader | notes | node:task-konspektor-extension | noteworthy:nw-konspektor-independent-reader |  | accepted |
 | e-men-konspektor-gap | mentions | node:task-konspektor-extension | concept:concept-second-implementer-gap |  | accepted |
 | e-mark-second-firstindependent | marks | waypoint:wp-first-independent-implementer | node:task-second-implementer |  | accepted |
+| e-dec-observability-konspektormarketplace | decomposes | node:goal-observability | node:task-konspektor-marketplace-janrock |  | proposed |

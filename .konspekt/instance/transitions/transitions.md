@@ -1556,3 +1556,6 @@ proposing agent was not recorded.
 | edge:e-mark-second-firstindependent | review | proposed | accepted | 2026-12-04T19:50:36Z | ni:///sha-256;wNDWkevFKbj4cU39ce3GqUo8xpEC12zgPTuNwBnt9xk | denisurusov |
 | edge:e-men-konspektor-gap | review | proposed | accepted | 2026-12-04T19:53:19Z | ni:///sha-256;F3mRpPmOBo24wS7usUXDjKJVTXdjurL6VTvY99dC_FM | denisurusov |
 | node:task-second-implementer | status | open | resolved | 2026-12-04T19:53:19Z | ni:///sha-256;F3mRpPmOBo24wS7usUXDjKJVTXdjurL6VTvY99dC_FM | denisurusov |
+| node:task-konspektor-marketplace-janrock | review |  | proposed | 2026-12-04T20:07:04Z | ni:///sha-256;hdGs0_RUv4lomf-JPWFldqkbwWbngxOJwRlqptu-mi4 | claude |
+| node:task-konspektor-marketplace-janrock | status |  | open | 2026-12-04T20:07:04Z | ni:///sha-256;hdGs0_RUv4lomf-JPWFldqkbwWbngxOJwRlqptu-mi4 | claude |
+| edge:e-dec-observability-konspektormarketplace | review |  | proposed | 2026-12-04T20:07:04Z | ni:///sha-256;hdGs0_RUv4lomf-JPWFldqkbwWbngxOJwRlqptu-mi4 | claude |
