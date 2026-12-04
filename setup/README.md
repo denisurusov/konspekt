@@ -233,6 +233,37 @@ it yourself, the source is at `implementations/intellij-plugin/app/` in the
 konspekt repo (output:
 `implementations/intellij-plugin/app/build/distributions/konspekt-intellij-<version>.zip`).
 
+### VS Code: Konspektor mind map
+
+**Konspektor** (`extensions/konspektor/` in the konspekt repo, contributed by
+Jan Rock) is a read-only VS Code extension. It writes the instance as one
+self-contained page, `.konspekt/konspektor.html`, and shows it as an expandable
+mind map: goals and tasks along `decomposes` edges, with noteworthy items,
+artifacts and waypoints under the node they attach to. It offers search,
+filters by kind and review, transition history, and source excerpts checked
+against their hashes. The panel follows the entity file open in the editor and
+refreshes when files under `.konspekt/` change. It has no runtime dependencies
+and requires VS Code 1.90 or newer.
+
+No prebuilt package is published yet. From a clone of the konspekt repo, either
+run it from source:
+
+    code --extensionDevelopmentPath=<konspekt>/extensions/konspektor <your-repo>
+
+or build and install a package (`npx` downloads `@vscode/vsce`):
+
+    cd <konspekt>/extensions/konspektor
+    npx --yes @vscode/vsce package
+    code --install-extension konspektor-0.1.0.vsix
+
+Then run **Konspektor: Open Mind Map** from the command palette. Without VS
+Code, the CLI writes the same page:
+
+    node <konspekt>/extensions/konspektor/bin/konspektor.js <your-repo>
+
+The page is generated output. Add `.konspekt/konspektor.html` to your
+`.gitignore`.
+
 ## Optional components
 
 Scaffolding is create-or-refuse, so on its own it can never retrofit anything
