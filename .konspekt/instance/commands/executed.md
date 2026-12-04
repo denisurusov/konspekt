@@ -361,3 +361,7 @@ New rows below this backfill are recorded live.
 | goal-observability | ni:///sha-256;HRRALz2Inmly44qXb7i-b5O5WcM6CiptShbCsSn0ldE |
 | task-konspektor-extension | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |
 | task-konspektor-extension | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |
+| task-actions-node24 | ni:///sha-256;eMNc4ks-fEqlqjx_KRxeS7kdtsICo9pcBNgctLIj1a4 |
+| task-actions-node24 | ni:///sha-256;a07f9m2uAfsrTWRdNVCOmSHD2F5tM9eTQ2ZTy_SG2F4 |
+| task-actions-node24 | ni:///sha-256;it40B3M074q-3uPGzDVPFbMHCxxATpS6kWnVovrwAAo |
+| task-actions-node24 | ni:///sha-256;HRRALz2Inmly44qXb7i-b5O5WcM6CiptShbCsSn0ldE |
