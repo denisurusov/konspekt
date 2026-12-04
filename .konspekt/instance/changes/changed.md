@@ -853,3 +853,4 @@ commit order; the channel was not live during that work.
 | task-actions-node24 | 4596ce51e22ec9ed0b03aded738ff3dfbe774872 | setup/components/conformance/binding-audit-workflow.yml | 2026-12-04T19:27:23Z |
 | task-actions-node24 | 4596ce51e22ec9ed0b03aded738ff3dfbe774872 | setup/components/conformance/workflow.yml | 2026-12-04T19:27:23Z |
 | task-actions-node24 | 4596ce51e22ec9ed0b03aded738ff3dfbe774872 | setup/components/notify/workflow.yml | 2026-12-04T19:27:23Z |
+| task-actions-node24 | 2638904c0381e05d6df0f59a5374a9413637559b | .github/workflows/konspektor-release.yml | 2026-12-04T19:38:07Z |
