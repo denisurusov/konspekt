@@ -370,3 +370,4 @@ New rows below this backfill are recorded live.
 | task-actions-node24 | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |
 | nw-konspektor-independent-reader | ni:///sha-256;HRRALz2Inmly44qXb7i-b5O5WcM6CiptShbCsSn0ldE |
 | task-second-implementer | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |
+| goal-observability | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |
