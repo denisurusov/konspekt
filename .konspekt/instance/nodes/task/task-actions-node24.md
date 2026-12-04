@@ -2,11 +2,11 @@
 id: task-actions-node24
 type: task
 title: Move GitHub Actions to Node 24 action runtimes
-status: active
+status: resolved
 summary:
   origin: machine
   pinned: false
-  updatedAt: 2026-12-04T19:26:57Z
+  updatedAt: 2026-12-04T19:46:58Z
 review: accepted
 provenance:
   sourceRef: ni:///sha-256;22bE4By8afoRxtRFTBlpUABK5WtGLrjvoVxZabl47Po
@@ -14,7 +14,7 @@ provenance:
   timestamp: 2026-12-04T19:26:57Z
   confidence: 0.6
 createdAt: 2026-12-04T19:26:57Z
-updatedAt: 2026-12-04T19:26:57Z
+updatedAt: 2026-12-04T19:46:58Z
 ```
 # Task: Move GitHub Actions to Node 24 action runtimes
 
@@ -37,3 +37,9 @@ template sets `node-version: "20"`, the setup kit's drift check passes,
 no Node 20 deprecation annotation.
 
 Decomposes [[goal-adoption]].
+
+**Resolved.** `7bb3a5b` moved six workflows and three setup-kit templates to
+`actions/checkout@v7`, `actions/setup-node@v7` and `node-version: "24"`.
+Conformance, binding audit, review units, notify, `konspektor tests` and a
+`konspektor release` dry run (run 47410413079, enabled by `workflow_dispatch`)
+all ran with no Node 20 annotation.
