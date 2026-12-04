@@ -623,3 +623,4 @@ proposal.
 | e-dec-usability-hooklastcheckpoint | decomposes | node:goal-usability | node:task-session-hook-last-checkpoint |  | accepted |
 | e-dec-observability-konspektor | decomposes | node:goal-observability | node:task-konspektor-extension |  | accepted |
 | e-prod-konspektor | produces | node:task-konspektor-extension | artifact:artifact-konspektor |  | accepted |
+| e-dec-adoption-actionsnode24 | decomposes | node:goal-adoption | node:task-actions-node24 |  | accepted |
