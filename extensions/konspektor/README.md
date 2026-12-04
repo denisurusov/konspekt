@@ -3,14 +3,15 @@
 Version 0.1.0 (initial version)
 
 A VS Code extension that reads a repository's `.konspekt` folder and writes
-`.konspekt/instance/konspektor.html`: one self-contained page showing the
+`.konspekt/konspektor.html`: one self-contained page showing the
 project state as an expandable mind map. The page needs no server and no
 network, so it also opens straight from disk in a browser.
 
 [konspekt](https://github.com/finos-labs/konspekt) is an open standard for a
 portable, human-readable record of a project's state. Konspektor reads its
 [v1 serialization](https://github.com/finos-labs/konspekt/blob/main/spec/architecture/SERIALIZATION.md)
-and writes nothing to the instance except that one file.
+and writes nothing inside `.konspekt/instance/`. The page is generated output:
+add `.konspekt/konspektor.html` to `.gitignore` rather than committing it.
 
 ## What the map shows
 
@@ -57,9 +58,11 @@ From this folder:
     npm test             # node --test, no dependencies to install
     npm run package      # build konspektor-<version>.vsix with vsce
 
-Open this folder as the workspace root in VS Code and press F5 to start an
-Extension Development Host (the launch configuration is `.vscode/launch.json`),
-or install the `.vsix` with "Extensions: Install from VSIX…".
+Open this folder as the workspace root in VS Code and press F5, choosing the
+"VS Code Extension Development" debugger, to start an Extension Development
+Host. Or build the `.vsix` with `npm run package` and install it with
+"Extensions: Install from VSIX…". The `.vsix` is a build output and is not
+committed.
 
 The extension has no runtime dependencies. Front matter is read with a small
 parser for the YAML subset the konspekt serialization uses (`src/yaml.js`);

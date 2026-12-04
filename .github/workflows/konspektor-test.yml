@@ -1,0 +1,36 @@
+name: konspektor tests
+
+# Runs the Konspektor extension's test suite (extensions/konspektor/test) on
+# every push and pull request that touches the extension. The suite uses
+# node:test only; there are no dependencies to install.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "extensions/konspektor/**"
+  pull_request:
+    paths:
+      - "extensions/konspektor/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: konspektor-test-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Test
+        working-directory: extensions/konspektor
+        run: node --test

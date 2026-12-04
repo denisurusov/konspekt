@@ -252,7 +252,7 @@ test('write: only touches the file when the content changed', () => {
   assert.equal(isCurrent(fx.konspektDir), false);
   const first = write(fx.konspektDir);
   assert.equal(first.changed, true);
-  assert.equal(first.outFile, path.join(fx.inst, 'konspektor.html'));
+  assert.equal(first.outFile, path.join(fx.konspektDir, 'konspektor.html'));
   assert.equal(write(fx.konspektDir).changed, false);
   assert.equal(isCurrent(fx.konspektDir), true);
   fs.appendFileSync(path.join(fx.inst, 'noteworthy', 'nw-loose.md'), '\nMore.\n');
@@ -320,7 +320,7 @@ test('extension: commands generate the file and drive the panel', async () => {
   assert.deepEqual([...commands.keys()].sort(), ['konspektor.generate', 'konspektor.open', 'konspektor.openInBrowser']);
 
   await commands.get('konspektor.generate')();
-  const out = path.join(fx.inst, 'konspektor.html');
+  const out = path.join(fx.konspektDir, 'konspektor.html');
   assert.ok(fs.existsSync(out));
   assert.match(messages[0], /written: 5 entities, 6 edges, 4 issue\(s\)/);
 

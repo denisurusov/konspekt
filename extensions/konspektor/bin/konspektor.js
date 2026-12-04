@@ -10,7 +10,7 @@ const { write, isCurrent } = require('../src/generate');
 
 const USAGE = `Usage: konspektor [path] [--check] [--no-sources]
 
-Writes .konspekt/instance/konspektor.html for the konspekt instance at or above
+Writes .konspekt/konspektor.html for the konspekt instance at or above
 [path] (default: the current directory).
 
   --check       write nothing; exit 1 if konspektor.html is missing or stale

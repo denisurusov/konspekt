@@ -11,7 +11,7 @@ const { renderHtml } = require('./render');
 const OUTPUT_NAME = 'konspektor.html';
 
 function outputFile(konspektDir) {
-  return path.join(konspektDir, 'instance', OUTPUT_NAME);
+  return path.join(konspektDir, OUTPUT_NAME);
 }
 
 function build(konspektDir, options = {}) {
