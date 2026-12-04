@@ -621,3 +621,5 @@ proposal.
 | e-dec-taskprmap-graphqlerror | decomposes | node:investigation-task-pr-map | node:task-review-units-graphql-error |  | accepted |
 | e-dec-taskprmap-resterror | decomposes | node:investigation-task-pr-map | node:task-review-units-rest-error |  | accepted |
 | e-dec-usability-hooklastcheckpoint | decomposes | node:goal-usability | node:task-session-hook-last-checkpoint |  | accepted |
+| e-dec-observability-konspektor | decomposes | node:goal-observability | node:task-konspektor-extension |  | accepted |
+| e-prod-konspektor | produces | node:task-konspektor-extension | artifact:artifact-konspektor |  | accepted |
