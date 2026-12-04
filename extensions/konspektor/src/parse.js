@@ -1,6 +1,15 @@
 // Copyright 2026 Jan Rock
 // SPDX-License-Identifier: Apache-2.0
 
+// Konspektor's own reader over a konspekt instance: an independent
+// implementation of the serialization (spec/architecture/SERIALIZATION.md),
+// like the IntelliJ plugin's InstanceReader.kt (nw-konspektor-independent-reader).
+// It cannot import lib/conformance.mjs: this extension is CommonJS, that file is
+// an ES module with no published package, and a .vsix carries only this folder.
+// Front matter is read by ./yaml.js (the YAML subset the serialization uses).
+// The authoritative parser is lib/conformance.mjs (loadInstance); where the two
+// disagree, that parser is right.
+
 'use strict';
 
 const fs = require('node:fs');
