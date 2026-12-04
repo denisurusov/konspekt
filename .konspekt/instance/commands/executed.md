@@ -360,3 +360,4 @@ New rows below this backfill are recorded live.
 | goal-observability | ni:///sha-256;sK9GgM35Hr6iJozhzFFXL0k_X6Gb_B4d44N2Pqm2NR4 |
 | goal-observability | ni:///sha-256;HRRALz2Inmly44qXb7i-b5O5WcM6CiptShbCsSn0ldE |
 | task-konspektor-extension | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |
+| task-konspektor-extension | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |

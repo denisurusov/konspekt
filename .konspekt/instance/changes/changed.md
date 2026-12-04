@@ -843,3 +843,4 @@ commit order; the channel was not live during that work.
 | goal-observability | a78d6a83c41f006fee53dde01914a5bdadeb5c75 | extensions/konspektor/README.md | 2026-12-04T19:06:28Z |
 | goal-observability | a78d6a83c41f006fee53dde01914a5bdadeb5c75 | extensions/konspektor/package.json | 2026-12-04T19:06:28Z |
 | task-konspektor-extension | 8aa6daa145e58b40a48f1b612d918a3eaa89af7c | ROADMAP.md | 2026-12-04T19:06:28Z |
+| task-konspektor-extension | 6958649dd9f4b020637f34f805e9a5be6a7ceaaf | ROADMAP.md | 2026-12-04T19:25:06Z |
