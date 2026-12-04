@@ -411,6 +411,14 @@
   .unit{color:var(--ui-blue);text-decoration:underline;text-decoration-color:rgba(138,160,255,.4)}
 
   .cap{font-size:15px;color:var(--muted);line-height:1.4;margin-top:auto;padding-top:12px;max-width:none;text-wrap:pretty}
+  /* In your IDE: two screenshots side by side */
+  .ide-pair{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .ide-shot{margin:0;display:flex;flex-direction:column;gap:12px}
+  .ide-shot img{display:block;width:100%;height:336px;object-fit:cover;object-position:top left;
+    border:1px solid var(--rule);border-radius:10px;background:#fff}
+  .ide-shot figcaption{font-size:16px;line-height:1.4;color:var(--ink-soft)}
+  .ide-shot figcaption b{font-weight:600;color:var(--ink)}
+  .ide-pair + .cap code{font-family:var(--mono);font-size:13.5px;color:var(--ochre)}
 
   /* ---- chrome ---- */
   .bar{flex:0 0 auto;display:flex;align-items:center;gap:14px;height:54px;padding:0 18px;
@@ -990,7 +998,7 @@
             </table>
             <div class="p-foot"><span>Showing <b>4</b> of <b>58</b> entities · window of 10, scroll for the rest</span><span><i class="dot d-green"></i>synced just now · 58 entities · 1 changed</span></div>
           </div>
-          <p class="cap">A live view over the working tree, refreshed by a watcher. Two human writes &mdash; Accept a proposed atom, Resolve a work node. Recreated from the shared view&rsquo;s source. In VS Code, the Konspektor extension draws the same instance as a mind map in one self&#8209;contained page.</p>
+          <p class="cap">A live view over the working tree, refreshed by a watcher. Two human writes &mdash; Accept a proposed atom, Resolve a work node. Recreated from the shared view&rsquo;s source.</p>
         </div>
       </section>
 
@@ -1042,6 +1050,28 @@
             </div>
           </div>
           <p class="cap" style="padding-top:12px">Every <code style="font-family:var(--mono);font-size:13px">ni:</code> reference opens a source view stacked over the drawer, with its location in the store; the location is a link only when the store is browsable over http(s). Provenance indexes every reference that bears on the atom, its transitions included. Changes shows the pull request behind each commit. Connections lists the atom&rsquo;s edges and pops out to the whole graph. Data from konspekt&rsquo;s own instance.</p>
+        </div>
+      </section>
+
+      <!-- IN YOUR IDE · IntelliJ + VS Code -->
+      <section class="slide" data-bg="paper" data-title="In your IDE">
+        <div class="wrap">
+          <div class="head-row">
+            <h2 class="s-head" style="font-size:46px">The same instance, in the editor you use</h2>
+            <div class="eyebrow">IntelliJ plugin · VS Code extension</div>
+          </div>
+          <hr class="rule" style="margin:10px 0 18px">
+          <div class="ide-pair">
+            <figure class="ide-shot">
+              <img src="announcements/linkedin/post_2026-11-21/images/4_graph_konspekt_depth2.png" alt="IntelliJ IDEA: the konspekt plugin's graph window, centered on one task with its edges at depth 2" loading="lazy">
+              <figcaption><b>IntelliJ IDEA</b> &middot; a tool window with Changes, Stats, Goals and Decisions, and a graph around any entity. Accept and resolve in place.</figcaption>
+            </figure>
+            <figure class="ide-shot">
+              <img src="visuals/ide/konspektor-mind-map.png" alt="VS Code: the Konspektor mind map of the konspekt instance, with goal-observability selected and its detail panel open" loading="lazy">
+              <figcaption><b>VS Code &middot; Konspektor</b> &middot; a read&#8209;only mind map in one self&#8209;contained page. Follows the open file and checks each source excerpt against its hash.</figcaption>
+            </figure>
+          </div>
+          <p class="cap">Both read <code>.konspekt/instance/</code> from the working tree and refresh when it changes. The IntelliJ plugin installs from a release zip; Konspektor lives in <code>extensions/konspektor/</code>, contributed by Jan Rock.</p>
         </div>
       </section>
 
