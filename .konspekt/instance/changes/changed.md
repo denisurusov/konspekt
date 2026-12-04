@@ -823,3 +823,11 @@ commit order; the channel was not live during that work.
 | goal-observability | 4a2860d4e37d35b97e3cfa61e36899700cb70a83 | extensions/konspektor/src/render.js | 2026-12-04T15:54:01Z |
 | goal-observability | 4a2860d4e37d35b97e3cfa61e36899700cb70a83 | extensions/konspektor/src/yaml.js | 2026-12-04T15:54:01Z |
 | goal-observability | 4a2860d4e37d35b97e3cfa61e36899700cb70a83 | extensions/konspektor/test/konspektor.test.js | 2026-12-04T15:54:01Z |
+| goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | .github/workflows/konspektor-test.yml | 2026-12-04T18:19:45Z |
+| goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | .gitignore | 2026-12-04T18:19:45Z |
+| goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/.gitignore | 2026-12-04T18:19:45Z |
+| goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/README.md | 2026-12-04T18:19:45Z |
+| goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/bin/konspektor.js | 2026-12-04T18:19:45Z |
+| goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/konspektor-0.1.0.vsix | 2026-12-04T18:19:45Z |
+| goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/src/generate.js | 2026-12-04T18:19:45Z |
+| goal-observability | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | extensions/konspektor/test/konspektor.test.js | 2026-12-04T18:19:45Z |

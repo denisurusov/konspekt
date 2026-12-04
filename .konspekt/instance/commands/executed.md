@@ -349,3 +349,6 @@ New rows below this backfill are recorded live.
 | task-review-units-graphql-error | ni:///sha-256;ROQfyXAJysfiXWuCPr6FIiG1GhecdQOYv41adEK5BFQ |
 | task-review-units-graphql-error | ni:///sha-256;0oEiuCIxmqcYi8VGjwrMx1GB6_aXmgnYk8KsduhIo1k |
 | task-review-units-graphql-error | ni:///sha-256;jDTAf_IsCY7wZQVCvpfpWUTXH1JZpGu0fquTVX-6IxQ |
+| goal-observability | ni:///sha-256;HRRALz2Inmly44qXb7i-b5O5WcM6CiptShbCsSn0ldE |
+| goal-observability | ni:///sha-256;EBpqdnF6JkFH5nNj6YLiA9pz_jgpfcVTXUtbdLRMpy0 |
+| goal-observability | ni:///sha-256;p5kZYEVjdg9fNyNYh_lbGE2DKVZ9onrD6cfXXjJwYo0 |
