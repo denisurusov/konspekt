@@ -241,3 +241,11 @@ yet. `landed` is the default-branch commit that carries the change; `match` is
 |  | direct |  | 9dd49cf222615e1a27f128f543dfde2db0f9b549 | 2026-11-23T01:25:39Z | 9dd49cf222615e1a27f128f543dfde2db0f9b549 | same |
 |  | direct |  | 549cf61db38670c329ae1aa15376cece272bab49 | 2026-11-23T01:29:51Z | 549cf61db38670c329ae1aa15376cece272bab49 | same |
 |  | direct |  | 5a85cd0bd328f1ec3aa8975c816fb1b82f90e4e6 | 2026-11-23T01:41:52Z | 5a85cd0bd328f1ec3aa8975c816fb1b82f90e4e6 | same |
+| https://github.com/finos-labs/konspekt/pull/124 | merged | 458f4dd28f87fd42a359d947dbdf68d568e62fca | 4a2860d4e37d35b97e3cfa61e36899700cb70a83 | 2026-12-04T19:10:26Z | 4a2860d4e37d35b97e3cfa61e36899700cb70a83 | same |
+| https://github.com/finos-labs/konspekt/pull/125 | merged | 67833dc13ecc25bff8f7138d71106464b03abadf | 4a2860d4e37d35b97e3cfa61e36899700cb70a83 | 2026-12-04T19:10:23Z | 4a2860d4e37d35b97e3cfa61e36899700cb70a83 | same |
+| https://github.com/finos-labs/konspekt/pull/125 | merged | 67833dc13ecc25bff8f7138d71106464b03abadf | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | 2026-12-04T19:10:23Z | 4c452a85bb59bdeee210cdd57de540b0e1de45bb | same |
+| https://github.com/finos-labs/konspekt/pull/125 | merged | 67833dc13ecc25bff8f7138d71106464b03abadf | 05a7fe2adeed2f92131ff7983d1e320721f1e0a5 | 2026-12-04T19:10:23Z | 05a7fe2adeed2f92131ff7983d1e320721f1e0a5 | same |
+| https://github.com/finos-labs/konspekt/pull/125 | merged | 67833dc13ecc25bff8f7138d71106464b03abadf | e5cadbe9655dc22fce70fead282bfabf3fa61133 | 2026-12-04T19:10:23Z | e5cadbe9655dc22fce70fead282bfabf3fa61133 | same |
+| https://github.com/finos-labs/konspekt/pull/125 | merged | 67833dc13ecc25bff8f7138d71106464b03abadf | 0442a408216ae9756d0ebc7129b2efd295defad0 | 2026-12-04T19:10:23Z | 0442a408216ae9756d0ebc7129b2efd295defad0 | same |
+| https://github.com/finos-labs/konspekt/pull/125 | merged | 67833dc13ecc25bff8f7138d71106464b03abadf | a78d6a83c41f006fee53dde01914a5bdadeb5c75 | 2026-12-04T19:10:23Z | a78d6a83c41f006fee53dde01914a5bdadeb5c75 | same |
+| https://github.com/finos-labs/konspekt/pull/125 | merged | 67833dc13ecc25bff8f7138d71106464b03abadf | 8aa6daa145e58b40a48f1b612d918a3eaa89af7c | 2026-12-04T19:10:23Z | 8aa6daa145e58b40a48f1b612d918a3eaa89af7c | same |
