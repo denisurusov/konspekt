@@ -3,7 +3,7 @@
      Check freshness with: node tools/roadmap.mjs --check
      This file is a pure function of .konspekt/instance/ (no timestamps baked in).
      Goals and tasks are graph nodes; the horizon is derived from node status/review.
-     contentHash: sha256:ec512affc9c92e35 -->
+     contentHash: sha256:491a77050e1446be -->
 
 # konspekt roadmap
 
@@ -129,6 +129,10 @@ Help people process gen-AI outputs and follow long conversations by externalizin
 
 Make the state and history of an instance legible enough to act on. Read as queries over the typed graph — what has been proposed and accepted, how long proposals wait unanswered, how the work is progressing — the record becomes the basis for analysing the efficiency of the work, monitoring and controlling it while it runs, intervening when it goes off course, and drawing lessons from what happened afterwards. Every measure is a regenerable projection over the graph and adds nothing back to it.
 
+**Now** — _in progress_
+
+- Land the Konspektor VS Code mind-map extension (PR 124) and make it installable
+
 **Next** — _accepted and planned_
 
 - Automate ROADMAP.md regeneration on accepted graph change
@@ -250,4 +254,4 @@ Let several participants — people and agents — propose into and review one s
 
 ---
 
-Generated from 9 goal(s) and 117 task-listing(s) over the instance graph.
+Generated from 9 goal(s) and 118 task-listing(s) over the instance graph.

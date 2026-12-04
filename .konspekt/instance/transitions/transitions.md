@@ -1528,3 +1528,12 @@ proposing agent was not recorded.
 | edge:e-dec-taskprmap-resterror | review | proposed | accepted | 2026-11-23T01:41:44Z | ni:///sha-256;pnf3FAgXTyZY0foaQsl4_7xf5UjLmm1Tn5LuSXwJkdo | denisurusov |
 | node:task-session-hook-last-checkpoint | review | proposed | accepted | 2026-11-23T01:41:44Z | ni:///sha-256;pnf3FAgXTyZY0foaQsl4_7xf5UjLmm1Tn5LuSXwJkdo | denisurusov |
 | edge:e-dec-usability-hooklastcheckpoint | review | proposed | accepted | 2026-11-23T01:41:44Z | ni:///sha-256;pnf3FAgXTyZY0foaQsl4_7xf5UjLmm1Tn5LuSXwJkdo | denisurusov |
+| node:task-konspektor-extension | review |  | proposed | 2026-12-04T19:06:10Z | ni:///sha-256;FQAyKp8U8moL16vjFbtas_LPxr7znoX1Ek7EW_BeFDM | claude |
+| node:task-konspektor-extension | status |  | active | 2026-12-04T19:06:10Z | ni:///sha-256;FQAyKp8U8moL16vjFbtas_LPxr7znoX1Ek7EW_BeFDM | claude |
+| artifact:artifact-konspektor | review |  | proposed | 2026-12-04T19:06:10Z | ni:///sha-256;FQAyKp8U8moL16vjFbtas_LPxr7znoX1Ek7EW_BeFDM | claude |
+| edge:e-dec-observability-konspektor | review |  | proposed | 2026-12-04T19:06:10Z | ni:///sha-256;FQAyKp8U8moL16vjFbtas_LPxr7znoX1Ek7EW_BeFDM | claude |
+| edge:e-prod-konspektor | review |  | proposed | 2026-12-04T19:06:10Z | ni:///sha-256;FQAyKp8U8moL16vjFbtas_LPxr7znoX1Ek7EW_BeFDM | claude |
+| node:task-konspektor-extension | review | proposed | accepted | 2026-12-04T19:06:10Z | ni:///sha-256;8iHFV8NJ7373H6GGzWODtuJVzdhWqCO5LciqWwjOqA4 | denisurusov |
+| artifact:artifact-konspektor | review | proposed | accepted | 2026-12-04T19:06:10Z | ni:///sha-256;8iHFV8NJ7373H6GGzWODtuJVzdhWqCO5LciqWwjOqA4 | denisurusov |
+| edge:e-dec-observability-konspektor | review | proposed | accepted | 2026-12-04T19:06:10Z | ni:///sha-256;8iHFV8NJ7373H6GGzWODtuJVzdhWqCO5LciqWwjOqA4 | denisurusov |
+| edge:e-prod-konspektor | review | proposed | accepted | 2026-12-04T19:06:10Z | ni:///sha-256;8iHFV8NJ7373H6GGzWODtuJVzdhWqCO5LciqWwjOqA4 | denisurusov |

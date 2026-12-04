@@ -349,3 +349,14 @@ New rows below this backfill are recorded live.
 | task-review-units-graphql-error | ni:///sha-256;ROQfyXAJysfiXWuCPr6FIiG1GhecdQOYv41adEK5BFQ |
 | task-review-units-graphql-error | ni:///sha-256;0oEiuCIxmqcYi8VGjwrMx1GB6_aXmgnYk8KsduhIo1k |
 | task-review-units-graphql-error | ni:///sha-256;jDTAf_IsCY7wZQVCvpfpWUTXH1JZpGu0fquTVX-6IxQ |
+| goal-observability | ni:///sha-256;HRRALz2Inmly44qXb7i-b5O5WcM6CiptShbCsSn0ldE |
+| goal-observability | ni:///sha-256;EBpqdnF6JkFH5nNj6YLiA9pz_jgpfcVTXUtbdLRMpy0 |
+| goal-observability | ni:///sha-256;p5kZYEVjdg9fNyNYh_lbGE2DKVZ9onrD6cfXXjJwYo0 |
+| goal-observability | ni:///sha-256;EBpqdnF6JkFH5nNj6YLiA9pz_jgpfcVTXUtbdLRMpy0 |
+| goal-observability | ni:///sha-256;LMbp_IyzXrIpLzGVSiZ0fr8N9PVloWJ6Tj4xCkIgx_k |
+| goal-observability | ni:///sha-256;Zio3gKp2UvkXG3uK8CQ6vsmJjp8wCiKKSzUfFd6tdCQ |
+| goal-observability | ni:///sha-256;it40B3M074q-3uPGzDVPFbMHCxxATpS6kWnVovrwAAo |
+| goal-observability | ni:///sha-256;uwh7k59mfi4Q0fGhmPMySD-cIvy8KhOro7J43Jfs5JU |
+| goal-observability | ni:///sha-256;sK9GgM35Hr6iJozhzFFXL0k_X6Gb_B4d44N2Pqm2NR4 |
+| goal-observability | ni:///sha-256;HRRALz2Inmly44qXb7i-b5O5WcM6CiptShbCsSn0ldE |
+| task-konspektor-extension | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |

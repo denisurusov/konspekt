@@ -25,6 +25,8 @@
  * plus an operating envelope — and writes agent instruction files: the konspekt
  * stanza in AGENTS.md (the cross-tool standard) plus CLAUDE.md and GEMINI.md
  * pointers to it. --tool adds explicit per-tool files (cursor/copilot/windsurf).
+ * It appends generated-view paths (.konspekt/konspektor.html) to .gitignore
+ * when they are missing.
  *
  * Components are the second mode, and the reason it exists: scaffolding is
  * create-or-refuse, so it cannot retrofit anything onto a live instance
@@ -786,6 +788,25 @@ appendStanza("AGENTS.md", stanza, "konspekt stanza");
 appendStanza("CLAUDE.md", pointer, "konspekt pointer");
 appendStanza("GEMINI.md", pointer, "konspekt pointer");
 
+// Generated views that write into .konspekt/ but are not part of the record.
+// The Konspektor viewer (extensions/konspektor) writes .konspekt/konspektor.html,
+// a pure function of the instance; committing it would version derived output.
+// Append-if-missing, like the stanzas: an existing .gitignore keeps its lines.
+const IGNORED = [".konspekt/konspektor.html"];
+{
+  const p = join(root, ".gitignore");
+  const cur = existsSync(p) ? readFileSync(p, "utf8") : "";
+  const have = new Set(cur.split(/\r?\n/).map((l) => l.trim()));
+  const missing = IGNORED.filter((l) => !have.has(l));
+  if (!missing.length) {
+    console.log("  = .gitignore already ignores konspekt generated views (skipped)");
+  } else {
+    const block = "# konspekt: generated views (not part of the record)\n" + missing.join("\n") + "\n";
+    writeFileSync(p, cur ? cur.replace(/\s*$/, "") + "\n\n" + block : block);
+    console.log(cur ? "  ~ .gitignore (appended konspekt generated views)" : "  + .gitignore");
+  }
+}
+
 for (const t of tools) {
   if (t === "cursor") {
     const cp = join(root, ".cursor/rules/konspekt.mdc");
@@ -840,7 +861,7 @@ console.log("  2. Review .konspekt/OPERATING.md \u2014 the operating policy you 
 if (full) {
   console.log("  3. Commit:  git add . && git commit -m 'adopt konspekt'");
 } else {
-  console.log("  3. Commit:  git add .konspekt AGENTS.md CLAUDE.md GEMINI.md && git commit -m 'adopt konspekt'");
+  console.log("  3. Commit:  git add .konspekt AGENTS.md CLAUDE.md GEMINI.md .gitignore && git commit -m 'adopt konspekt'");
   const comps = listComponents();
   if (comps.length) {
     console.log(`  4. Optional add-ons: node setup/init.mjs --list  (${comps.join(", ")})`);
@@ -855,7 +876,7 @@ if (has("--push")) {
       // --full touched .konspekt, .claude and .github \u2014 stage the lot.
       execSync("git add .", { cwd: root, stdio: "inherit" });
     } else {
-      const agentFiles = ["AGENTS.md", "CLAUDE.md", "GEMINI.md",
+      const agentFiles = ["AGENTS.md", "CLAUDE.md", "GEMINI.md", ".gitignore",
         ".github/copilot-instructions.md", ".windsurfrules", ".cursor/rules/konspekt.mdc"]
         .filter((f) => existsSync(join(root, f)));
       execSync(`git add .konspekt ${agentFiles.join(" ")}`, { cwd: root, stdio: "inherit" });

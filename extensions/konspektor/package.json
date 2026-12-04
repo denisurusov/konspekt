@@ -1,0 +1,87 @@
+{
+  "name": "konspektor",
+  "displayName": "Konspektor",
+  "description": "Mind map of a repository's konspekt project state, generated as a self-contained konspektor.html.",
+  "version": "0.1.0",
+  "publisher": "janrock",
+  "private": true,
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/finos-labs/konspekt.git",
+    "directory": "extensions/konspektor"
+  },
+  "homepage": "https://github.com/finos-labs/konspekt/tree/main/extensions/konspektor#readme",
+  "bugs": {
+    "url": "https://github.com/finos-labs/konspekt/issues"
+  },
+  "engines": {
+    "vscode": "^1.90.0",
+    "node": ">=20"
+  },
+  "categories": [
+    "Visualization"
+  ],
+  "keywords": [
+    "konspekt",
+    "mind map",
+    "provenance",
+    "decisions"
+  ],
+  "main": "./src/extension.js",
+  "bin": {
+    "konspektor": "bin/konspektor.js"
+  },
+  "activationEvents": [
+    "workspaceContains:.konspekt/instance/project.md"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "konspektor.open",
+        "title": "Open Mind Map",
+        "category": "Konspektor",
+        "icon": "$(type-hierarchy)"
+      },
+      {
+        "command": "konspektor.generate",
+        "title": "Generate konspektor.html",
+        "category": "Konspektor"
+      },
+      {
+        "command": "konspektor.openInBrowser",
+        "title": "Open konspektor.html in Browser",
+        "category": "Konspektor"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "konspektor.open",
+          "when": "resourcePath =~ /[\\\\/]\\.konspekt[\\\\/]/",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Konspektor",
+      "properties": {
+        "konspektor.autoGenerate": {
+          "type": "boolean",
+          "default": false,
+          "description": "Rewrite konspektor.html whenever a Markdown file under .konspekt changes. While the mind map panel is open it is kept current regardless of this setting."
+        },
+        "konspektor.embedSources": {
+          "type": "boolean",
+          "default": true,
+          "description": "Embed the text of source excerpts in konspektor.html so provenance can be read in the page. Turn off to keep the file small."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "test": "node --test",
+    "generate": "node bin/konspektor.js",
+    "package": "npx --yes @vscode/vsce@4.1.1 package"
+  }
+}

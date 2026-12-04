@@ -51,6 +51,7 @@ sit outside it.
     ├─ konspekt-binding-audit.yml    # runs the binding audit on every push/PR
     └─ konspekt-notify.yml           # opens an issue when an entity changes review state
     AGENTS.md  CLAUDE.md  GEMINI.md  # agent-instruction files (stanza + pointers)
+    .gitignore                       # gets .konspekt/konspektor.html (generated view) appended
 
 **Installed tooling lives under `.konspekt/lib/`.** Every script the adopter
 executes — the conformance checker's full import closure
@@ -115,6 +116,10 @@ Cursor, Codex, Copilot, Grok, Windsurf, Zed, Aider, and others. `CLAUDE.md` and
 their own filename; the stanza stays single-source in `AGENTS.md`. Pass
 `--tool cursor|copilot|windsurf` (repeatable) for explicit per-tool files where a
 team wants them — redundant with native `AGENTS.md` support, so off by default.
+
+**`.gitignore`** gets `.konspekt/konspektor.html` appended (created if absent,
+skipped if the line is already there), so the page the Konspektor viewer
+generates is not committed.
 
 **The four surfaces, by lifecycle:**
 
@@ -232,6 +237,42 @@ Install the prebuilt zip from the latest release — no build required:
 it yourself, the source is at `implementations/intellij-plugin/app/` in the
 konspekt repo (output:
 `implementations/intellij-plugin/app/build/distributions/konspekt-intellij-<version>.zip`).
+
+### VS Code: Konspektor mind map
+
+**Konspektor** (`extensions/konspektor/` in the konspekt repo, contributed by
+Jan Rock) is a read-only VS Code extension. It writes the instance as one
+self-contained page, `.konspekt/konspektor.html`, and shows it as an expandable
+mind map: goals and tasks along `decomposes` edges, with noteworthy items,
+artifacts and waypoints under the node they attach to. It offers search,
+filters by kind and review, transition history, and source excerpts checked
+against their hashes. The panel follows the entity file open in the editor and
+refreshes when files under `.konspekt/` change. It has no runtime dependencies
+and requires VS Code 1.90 or newer.
+
+Each Konspektor release (tag `konspektor-v<version>`) attaches
+`konspektor-<version>.vsix` to its GitHub release at
+<https://github.com/finos-labs/konspekt/releases>; install it with
+`code --install-extension konspektor-<version>.vsix` or "Extensions: Install
+from VSIX…". Without a release, from a clone of the konspekt repo, either run it
+from source:
+
+    code --extensionDevelopmentPath=<konspekt>/extensions/konspektor <your-repo>
+
+or build and install a package (`npx` downloads `@vscode/vsce`):
+
+    cd <konspekt>/extensions/konspektor
+    npx --yes @vscode/vsce package
+    code --install-extension konspektor-0.1.0.vsix
+
+Then run **Konspektor: Open Mind Map** from the command palette. Without VS
+Code, the CLI writes the same page:
+
+    node <konspekt>/extensions/konspektor/bin/konspektor.js <your-repo>
+
+The page is generated output. `setup/init.mjs` adds `.konspekt/konspektor.html`
+to `.gitignore` when it scaffolds; in a repo adopted before that, add the line
+yourself.
 
 ## Optional components
 

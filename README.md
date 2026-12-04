@@ -52,6 +52,7 @@ The layers compose rather than collide: a konspekt instance is a clean, human-va
 - `.konspekt/` — the konspekt umbrella. Holds `instance/` (konspekt eating its own dog food: the live state of building konspekt, in konspekt's own format — the first guinea pig) plus this repo's operating envelope (`OPERATING.md`, `NOTES.md`).
 - `visual/` — a read-only context explorer that bakes a snapshot of the instance and renders the `decomposes` DAG; parsing doubles as a conformance check.
 - `implementations/` — reference implementations of the read/act surface over one shared view: `implementation-zero` (a local Node + Electron UI with a filesystem watcher) and an IntelliJ plugin (an in-process reader in the IDE). Both are read-mostly, with human accept/resolve write actions.
+- `extensions/` — optional integrations, including [Konspektor](extensions/konspektor/README.md), a VS Code extension and standalone HTML mind map for a `.konspekt/` instance.
 - `tools/` — zero-dependency Node CLIs that project the instance graph (`roadmap.mjs`, the posters) and query it (`views.mjs`), each a pure function of the instance. See `tools/README.md`. Conformance itself runs from `lib/validate.mjs`.
 - `docs/` — rendered visuals: the project overview and the generated posters under `docs/visuals/`.
 

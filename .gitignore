@@ -8,3 +8,6 @@ dist/
 distribution/latest/
 .claude/.binding/
 .konspekt-fleet/
+
+# Konspektor output (extensions/konspektor), generated from the instance
+.konspekt/konspektor.html
