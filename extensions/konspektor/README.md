@@ -64,6 +64,17 @@ Host. Or build the `.vsix` with `npm run package` and install it with
 "Extensions: Install from VSIX…". The `.vsix` is a build output and is not
 committed.
 
+## Release
+
+Set `version` in `package.json`, merge, then push a matching tag:
+
+    git tag konspektor-v<version> && git push origin konspektor-v<version>
+
+`.github/workflows/konspektor-release.yml` runs the tests, packages
+`konspektor-<version>.vsix`, and attaches it to a GitHub release for the tag. If
+the repository secret `VSCE_PAT` is set, it also publishes the same package to
+the Visual Studio Marketplace under the `publisher` named in `package.json`.
+
 The extension has no runtime dependencies. Front matter is read with a small
 parser for the YAML subset the konspekt serialization uses (`src/yaml.js`);
 anchors and tags are rejected rather than guessed at. The output is a pure

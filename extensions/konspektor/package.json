@@ -82,6 +82,6 @@
   "scripts": {
     "test": "node --test",
     "generate": "node bin/konspektor.js",
-    "package": "npx --yes @vscode/vsce package"
+    "package": "npx --yes @vscode/vsce@4.1.1 package"
   }
 }
