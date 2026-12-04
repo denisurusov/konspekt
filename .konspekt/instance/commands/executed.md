@@ -368,3 +368,4 @@ New rows below this backfill are recorded live.
 <!-- Correction (2026-12-04): the next row records the same single execution as the earlier task-actions-node24 sed row (ni:///sha-256;eMNc4ks-fEqlqjx_KRxeS7kdtsICo9pcBNgctLIj1a4), whose stored text lost the backslashes in the grep pattern (\| stored as |). The next row holds the command as run. -->
 | task-actions-node24 | ni:///sha-256;ZKph1MgVwIZDOS7j0bt9wX-T_M2-hA5wwMLJblb3-fA |
 | task-actions-node24 | ni:///sha-256;X0bSMwbNwlxjKibsQHWJb8zbEWDNnqAG1z4FCf-HQZE |
+| nw-konspektor-independent-reader | ni:///sha-256;HRRALz2Inmly44qXb7i-b5O5WcM6CiptShbCsSn0ldE |
