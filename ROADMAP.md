@@ -3,7 +3,7 @@
      Check freshness with: node tools/roadmap.mjs --check
      This file is a pure function of .konspekt/instance/ (no timestamps baked in).
      Goals and tasks are graph nodes; the horizon is derived from node status/review.
-     contentHash: sha256:e5f5ecaee4ba5ecc -->
+     contentHash: sha256:f1c707f5504cc956 -->
 
 # konspekt roadmap
 
@@ -162,7 +162,6 @@ Keep a project's working context — its instructions, accumulated decisions, an
 - Decide whether instance/ directory layout should be regularized
 - Consider an "outcome" node type for testable controls
 - Make notifications portable
-- Find the second implementer
 
 **Shipped** — _resolved_
 
@@ -173,6 +172,7 @@ Keep a project's working context — its instructions, accumulated decisions, an
 - Re-capture the walkthrough frames after cdm-collateral migrates to ni: references
 - Re-serialize the instance to the reconciled spec
 - Reconcile canonical schema into spec/
+- Find the second implementer
 - Lock the serialization format
 - Vendor-neutral agent integration — move .claude to a neutral location
 - Wrap long source and command paths in the shared view
