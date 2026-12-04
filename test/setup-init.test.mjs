@@ -37,6 +37,7 @@ const EXPECTED = [
   "AGENTS.md",
   "CLAUDE.md",
   "GEMINI.md",
+  ".gitignore",
 ];
 
 const failures = [];
@@ -59,6 +60,11 @@ try {
   for (const rel of EXPECTED) {
     if (!existsSync(join(tmp, rel))) failures.push(`missing: ${rel}`);
   }
+
+  // .gitignore names the generated Konspektor page exactly once.
+  const ignored = readFileSync(join(tmp, ".gitignore"), "utf8").split(/\r?\n/)
+    .filter((l) => l.trim() === ".konspekt/konspektor.html");
+  if (ignored.length !== 1) failures.push(`.gitignore should list .konspekt/konspektor.html once, has ${ignored.length}`);
 
   // The scaffolded instance ships an empty transition log and is conformant: the
   // file exists (so it is not "no-transition-log"), it holds no rows, and a fresh
